@@ -10,6 +10,7 @@ const LAST_MODIFIED = {
   home: "2026-11-16",
   cases: "2026-11-16",
   privacidade: "2026-08-29",
+  palavrasChave: "2026-12-01",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -31,6 +32,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: LAST_MODIFIED.privacidade,
       changeFrequency: "yearly",
       priority: 0.2,
+    },
+    {
+      url: `${BASE}/palavras-chave`,
+      lastModified: LAST_MODIFIED.palavrasChave,
+      changeFrequency: "monthly",
+      priority: 0.3,
     },
   ];
 }
